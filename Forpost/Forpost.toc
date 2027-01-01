@@ -1,0 +1,53 @@
+## Interface: 16001, 16002
+## Title: Forpost
+## Notes: A controller-friendly mail window. Letters by kind, everything taken with one button, and sending without scrolling.
+## Author: Axios Moirai
+## Version: 0.11.0
+## SavedVariables: AxiosMoiraiSharedDB, ForpostDB
+## SavedVariablesPerCharacter: ForpostLog
+## IconTexture: Interface\Icons\INV_Letter_15
+## OptionalDeps: Forvender, ControllerForever, ControllerForever_WindowSkins, ForeverProfiteer, Posty_Forever
+## Category: Mail
+
+Shared\Shared.lua
+Shared\Page.lua
+Core.lua
+Layout.lua
+Themes.lua
+Theme.lua
+UI.lua
+Borders.lua
+Mirror.lua
+Skin.lua
+Input.lua
+Items.lua
+Modules\TooltipDock.lua
+Modules\MailPartners.lua
+Mail.lua
+People.lua
+Panel.lua
+Bags.lua
+Kit.lua
+Window.lua
+Options.lua
+Draft.lua
+Modules\Inbox.lua
+Modules\Letter.lua
+Modules\Keyboard.lua
+Modules\Question.lua
+Modules\Professions.lua
+Modules\Never.lua
+Modules\Send.lua
+Modules\Forward.lua
+Modules\Sent.lua
+Modules\History.lua
+Modules\Characters.lua
+Modules\Requests.lua
+Modules\Search.lua
+Modules\Met.lua
+Modules\Friends.lua
+Modules\Trades.lua
+Modules\Petitions.lua
+Modules\PostyCopy.lua
+Together.lua
+Main.lua
