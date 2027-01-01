@@ -2,7 +2,7 @@
 ## Title: Forpost
 ## Notes: A controller-friendly mail window. Letters by kind, everything taken with one button, and sending without scrolling.
 ## Author: Axios Moirai
-## Version: 0.11.0
+## Version: 0.11.1
 ## SavedVariables: AxiosMoiraiSharedDB, ForpostDB
 ## SavedVariablesPerCharacter: ForpostLog
 ## IconTexture: Interface\Icons\INV_Letter_15
