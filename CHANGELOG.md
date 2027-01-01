@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.1 (January 1, 2027)
+
+- The right stick turns the pages on the Forfig page too, with a hint for it at the bottom.
+
 ## 0.11.0 (January 1, 2027)
 
 The first version on GitHub.
